@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23T01:01:42+00:00",
+ "generated": "2026-11-30T02:05:53+00:00",
  "companies": {
   "ASML": {
    "cik": 937966,
@@ -21497,6 +21497,11 @@
      "instance": "https://www.sec.gov/Archives/edgar/data/1373715/000137371526000007/now-20251231_htm.xml"
     }
    ],
+   "errors": []
+  },
+  "Anthropic": {
+   "cik": 2130357,
+   "filings": [],
    "errors": []
   }
  }
