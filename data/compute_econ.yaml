@@ -4,16 +4,16 @@
 gpu_rates:
   # Neocloud benchmark rates (Silicon Data). Add [date, $/GPU-hr] points, newest last.
   - gpu: B200
-    series: [["2026-01-01", 4.40], ["2026-06-01", 5.42], ["2026-07-01", 5.63], ["2026-08-01", 5.67], ["2026-09-01", 5.62], ["2026-10-20", 6.14], ["2026-11-07", 6.80]]
-    src: "Silicon Data SDB200RT (blog Aug 2026; index page 20 Oct, 7 Nov)"
+    series: [["2026-01-01", 4.40], ["2026-06-01", 5.42], ["2026-07-01", 5.63], ["2026-08-01", 5.67], ["2026-09-01", 5.62], ["2026-10-20", 6.14], ["2026-11-07", 6.80], ["2026-12-07", 7.65]]
+    src: "Silicon Data SDB200RT (blog Aug 2026; index page 20 Oct, 7 Nov, 7 Dec)"
     url: "https://www.silicondata.com/products/silicon-index/b200"
   - gpu: H200
-    series: [["2026-09-07", 3.29], ["2026-10-20", 3.53], ["2026-11-07", 3.53]]
-    src: "Silicon Data (blog Aug 2026; index page 20 Oct, 7 Nov)"
+    series: [["2026-09-07", 3.29], ["2026-10-20", 3.53], ["2026-11-07", 3.53], ["2026-12-07", 3.66]]
+    src: "Silicon Data (blog Aug 2026; index page 20 Oct, 7 Nov, 7 Dec)"
     url: "https://www.silicondata.com/products/silicon-index/h200"
   - gpu: H100
-    series: [["2026-04-01", 2.63], ["2026-05-31", 2.73], ["2026-07-27", 2.75], ["2026-09-07", 2.63], ["2026-10-20", 2.85]]
-    src: "Silicon Data SDH100RT (blog posts; index page 20 Oct)"
+    series: [["2026-04-01", 2.63], ["2026-05-31", 2.73], ["2026-07-27", 2.75], ["2026-09-07", 2.63], ["2026-10-20", 2.85], ["2026-12-07", 3.18]]
+    src: "Silicon Data SDH100RT (blog posts; index page 20 Oct, 7 Dec)"
     url: "https://www.silicondata.com/products/silicon-index/h100"
 
 tier_spread:
@@ -43,6 +43,7 @@ tier_spread:
     - {date: "2026-09-07", neocloud: 2.63, src: "Silicon Data, B200 update (Aug 2026)", url: "https://www.silicondata.com/blog/b200-rental-price-august-2026-update"}
     - {date: "2026-09-21", hyperscaler: 7.17, neocloud: 2.60, src: "Silicon Data index pages (H100)", url: "https://www.silicondata.com/products/silicon-index/h100"}
     - {date: "2026-10-20", hyperscaler: 7.14, neocloud: 2.85, src: "Silicon Data index pages (H100)", url: "https://www.silicondata.com/products/silicon-index/h100"}
+    - {date: "2026-12-07", hyperscaler: 7.02, neocloud: 3.18, src: "Silicon Data index pages (H100 neocloud and hyperscaler, as of 7 Dec)", url: "https://www.silicondata.com/products/silicon-index"}
   events:
     - {date: "2025-06-15", label: "AWS price cut", text: "AWS cuts H100 instance prices (~44-45%)", src: "Silicon Data, H100 price spike", url: "https://www.silicondata.com/blog/h100-price-spike"}
   regional:
@@ -62,13 +63,13 @@ tier_spread:
 
 on_demand:
   # Median on-demand list prices, for the gap between dedicated GPU clouds and hyperscalers.
-  date: "2026-10-01"
-  src: "Thunder Compute market survey (a competing provider; self-reported)"
+  date: "2026-12-02"
+  src: "Thunder Compute market survey, Dec 2026 update (a competing provider; self-reported). Oct 2026 survey: H100 4.17 / 7.89, H200 4.50 / 10.44, B200 7.88 / 15.18"
   url: "https://www.thundercompute.com/blog/ai-gpu-rental-market-trends"
   rows:
-    - {gpu: H100, dedicated: 4.17, hyperscaler: 7.89}
-    - {gpu: H200, dedicated: 4.50, hyperscaler: 10.44}
-    - {gpu: B200, dedicated: 7.88, hyperscaler: 15.18}
+    - {gpu: H100, dedicated: 4.29, hyperscaler: 10.98}
+    - {gpu: H200, dedicated: 5.00, hyperscaler: 10.60}
+    - {gpu: B200, dedicated: 8.10, hyperscaler: 15.18}
 
 price_trends:
   # Rates of change in the cost of intelligence. Add new studies as they appear.

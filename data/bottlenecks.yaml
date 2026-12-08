@@ -30,7 +30,8 @@ indicators:
       - ["2026-09-01", 5.62]
       - ["2026-10-20", 6.14]
       - ["2026-11-07", 6.80]
-    note: "Jan value derived from the reported +27.6% year-to-date change at 1 Sep. 20 Oct and 7 Nov readings from the public B200 index page."
+      - ["2026-12-07", 7.65]
+    note: "Jan value derived from the reported +27.6% year-to-date change at 1 Sep. 20 Oct, 7 Nov and 7 Dec readings from the public B200 index page."
     sources:
       - {src: "Silicon Data, B200 rental price update (Aug 2026)", url: "https://www.silicondata.com/blog/b200-rental-price-august-2026-update"}
       - {src: "Silicon Data B200 index page", url: "https://www.silicondata.com/products/silicon-index/b200"}
@@ -42,10 +43,12 @@ indicators:
     fresh_days: 45
     update: "Monthly, from the same Silicon Data post (spot and 3/6/12-month quoted rates), or from GPU2 futures prices once trading is established."
     curve:
-      date: "2026-09-07"
-      points: [["Spot", 5.69], ["3m", 5.73], ["6m", 5.64], ["12m", 5.39]]
+      date: "2026-11-29"
+      points: [["Spot", 7.21], ["12m", 6.72]]
+    note: "29 Nov 2026 rates from Silicon Data (1 Dec post): 12-month 7% below spot; 24-month $5.99 (17% below). No 3- or 6-month rates published in that post. Previous curve (7 Sep): Spot 5.69, 3m 5.73, 6m 5.64, 12m 5.39."
     sources:
       - {src: "Silicon Data, B200 rental price update (Aug 2026)", url: "https://www.silicondata.com/blog/b200-rental-price-august-2026-update"}
+      - {src: "Silicon Data, GPU rents outrun the forward curve (1 Dec 2026)", url: "https://www.silicondata.com/blog/gpu-rents-outrun-forward-curve-h100-b200"}
   - id: h100_rent
     layer: Accelerators (rental)
     name: H100 rental rate (neocloud)
@@ -57,6 +60,7 @@ indicators:
       - ["2026-07-27", 2.75]
       - ["2026-09-07", 2.63]
       - ["2026-10-20", 2.85]
+      - ["2026-12-07", 3.18]
     sources:
       - {src: "Silicon Data, B200 rental price update (Aug 2026)", url: "https://www.silicondata.com/blog/b200-rental-price-august-2026-update"}
       - {src: "Silicon Data H100 index page", url: "https://www.silicondata.com/products/silicon-index/h100"}
@@ -72,11 +76,12 @@ indicators:
       - ["2026-06-30", 60]
       - ["2026-09-30", 15.5]
       - ["2026-12-31", 12.5]
-    note: "Q1: 'up to 98%'. Q2: ~60% (forecast 58-63%). Q3: forecast 13-18%, midpoint shown. Q4: forecast 10-15% (TrendForce, 30 Sep 2026), midpoint shown; TrendForce expects the pace to moderate. Still rising, but decelerating."
+    note: "Q1: 'up to 98%'. Q2: ~60% (forecast 58-63%). Q3: forecast 13-18%, midpoint shown. Q4: forecast 10-15% (TrendForce, 30 Sep 2026), midpoint shown; TrendForce expects the pace to moderate. Still rising, but decelerating. TrendForce (27 Nov 2026) gives no 1Q27 range yet; its base case has increases narrowing through 2027, levelling off in 2H27 and contract prices falling across all products from 1Q28 (bear case: declines from 4Q27)."
     sources:
       - {src: "AI Weekly, citing TrendForce (Jun 2026)", url: "https://aiweekly.co/alerts/trendforce-dram-prices-to-jump-63-again-in-q2"}
       - {src: "Hardware Busters, citing TrendForce (Jul 2026)", url: "https://hwbusters.com/news/memory-prices-keep-climbing-in-q3-but-the-surge-is-finally-cooling/"}
       - {src: "TrendForce, 4Q26 memory contract price forecast (30 Sep 2026)", url: "https://www.trendforce.com/presscenter/news/20260930-13258.html"}
+      - {src: "TrendForce, DRAM price outlook 2027-28 (27 Nov 2026)", url: "https://www.trendforce.com/presscenter/news/20261127-13327.html"}
   - id: dc_vacancy
     layer: Data centres
     name: Vacancy, primary North American markets

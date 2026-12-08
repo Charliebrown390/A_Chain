@@ -17,6 +17,7 @@ issuance:
   - {date: "2026-11", issuer: ORCL, usd_bn: 10.0, note: "Five tranches, 2029-2046, 7.000-8.650%; priced 2 Nov alongside a $10B common-stock sale", src: "Neoteo", url: "https://www.neoteo.com/en/oracle-priced-20-billion-in-stock-and-senior-notes"}
   - {date: "2026-11", issuer: GOOGL, usd_bn: 6.7, note: "EUR 6B, seven tranches, 3.700-5.250%; priced 2 Nov", src: "24/7 Wall St", url: "https://247wallst.com/investing/2026/11/03/big-tech-just-tried-to-borrow-more-than-35-billion-in-a-single-day/"}
   - {date: "2026-11", issuer: META, usd_bn: 15.0, note: "Five tranches, 5-30 years, yields 5.85-7.53%, $58B of orders; followed by a debut euro deal of about EUR 9B (4 Nov)", src: "CoinGape, citing Bloomberg", url: "https://coingape.com/meta-launches-first-ever-euro-denominated-bond-offering-following-15-billion-us-debt-sale/"}
+  - {date: "2026-12", issuer: AMZN, usd_bn: 13.0, note: "0.75% convertible senior notes due Jan 2030, ~30% conversion premium; priced 1 Dec; up to $2B more on the purchasers' option", src: "Amazon press release", url: "https://press.aboutamazon.com/2026/12/amazon-com-inc-announces-pricing-of-13-billion-0-75-convertible-senior-notes"}
 
 facts:
   - {text: "The five hyperscalers issued $121B of US corporate bonds in 2025, against an average of $28B a year in 2020-24.", src: "Reuters via Yahoo Finance (BofA data)", url: "https://finance.yahoo.com/news/ai-hyperscalers-drive-higher-us-225314460.html"}
@@ -29,6 +30,7 @@ marker_bonds:
   # Bonds whose price tells you how lenders view the riskiest part of the chain. Add a new row each time you check.
   - {issuer: CRWV, bond: "9.625% unsecured notes due 2032", date: "2026-10-14", price: 79.5, yield: 15.06, src: "Forbes, citing Barron's", url: "https://www.forbes.com/sites/jimosman/2026/10/14/coreweave-bonds-are-warning-of-a-bigger-problem-for-ai-stocks/"}
   - {issuer: CRWV, bond: "9.625% unsecured notes due 2032 (yield 'above 16%'; no price published)", date: "2026-11-06", yield: 16.0, src: "24/7 Wall St via Yahoo Finance", url: "https://finance.yahoo.com/markets/stocks/articles/coreweave-bonds-now-yield-more-153753330.html"}
+  - {issuer: CRWV, bond: "9.625% unsecured notes due 2032 (intraday low, record; no yield published)", date: "2026-11-24", price: 74.9, src: "FourWeekMBA, citing Bloomberg (TRACE)", url: "https://fourweekmba.com/ai-coreweave-bonds-hit-record-lows-7-75b-now-priced-near-6b/"}
 
 capex_guidance:
   # Latest capex figures and guidance from results (USD). Update after each earnings season.
