@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T01:58:26+00:00",
+ "generated": "2026-12-14T09:03:59+00:00",
  "companies": {
   "ASML": {
    "cik": 937966,
@@ -264,6 +264,335 @@
   "AMAT": {
    "cik": 6951,
    "filings": [
+    {
+     "kind": "annual",
+     "form": "10-K",
+     "accession": "0001628280-26-078645",
+     "filed": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
+     "facts": [
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 3585000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-25",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 2566000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-26",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 246000000.0,
+       "unit": "usd",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 239000000.0,
+       "unit": "usd",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 205000000.0,
+       "unit": "usd",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 3585000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-25",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 2566000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-26",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+       "value": 1200000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-25",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.66,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-25",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-10-26"
+       }
+      },
+      {
+       "concept": "us-gaap:GuaranteeObligationsMaximumExposure",
+       "value": 249000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-25",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.2,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.15,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerTwoMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.11,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerThreeMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.19,
+       "unit": "number",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.15,
+       "unit": "number",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerTwoMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.12,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.11,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {
+        "srt:MajorCustomersAxis": "amat:CustomerTwoMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.63,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:FoundryAndLogicMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.68,
+       "unit": "number",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:FoundryAndLogicMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.7,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:FoundryAndLogicMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.3,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.26,
+       "unit": "number",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.26,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.07,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:FlashMemoryMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.06,
+       "unit": "number",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:FlashMemoryMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.04,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {
+        "srt:ProductOrServiceAxis": "amat:FlashMemoryMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2024-10-28",
+       "end": "2025-10-26",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-10-27",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
+       }
+      }
+     ],
+     "instance": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025_htm.xml"
+    },
     {
      "kind": "quarterly",
      "form": "10-Q",
@@ -1006,326 +1335,6 @@
       }
      ],
      "instance": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726_htm.xml"
-    },
-    {
-     "kind": "annual",
-     "form": "10-K",
-     "accession": "0001628280-25-056742",
-     "filed": "2025-12-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
-     "facts": [
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 2566000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-26",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 2849000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-27",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 239000000.0,
-       "unit": "usd",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 205000000.0,
-       "unit": "usd",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 205000000.0,
-       "unit": "usd",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 2566000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-26",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 2849000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-27",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 1700000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-26",
-       "dims": {
-        "us-gaap:ContractWithCustomerDurationAxis": "us-gaap:LongTermContractWithCustomerMember"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.53,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-26",
-       "dims": {
-        "us-gaap:ContractWithCustomerDurationAxis": "us-gaap:LongTermContractWithCustomerMember",
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2025-10-27"
-       }
-      },
-      {
-       "concept": "us-gaap:GuaranteeObligationsMaximumExposure",
-       "value": 350000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-26",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.19,
-       "unit": "number",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {
-        "srt:MajorCustomersAxis": "amat:CustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.15,
-       "unit": "number",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {
-        "srt:MajorCustomersAxis": "amat:CustomerTwoMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.12,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {
-        "srt:MajorCustomersAxis": "amat:CustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.11,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {
-        "srt:MajorCustomersAxis": "amat:CustomerTwoMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.19,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "srt:MajorCustomersAxis": "amat:CustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.15,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "srt:MajorCustomersAxis": "amat:CustomerTwoMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.67,
-       "unit": "number",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:FoundryLogicAndOtherMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.68,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:FoundryLogicAndOtherMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.77,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:FoundryLogicAndOtherMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.26,
-       "unit": "number",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.28,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.17,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:DynamicRandomAccessMemoryMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.07,
-       "unit": "number",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:FlashMemoryMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.04,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:FlashMemoryMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.06,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "srt:ProductOrServiceAxis": "amat:FlashMemoryMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2024-10-28",
-       "end": "2025-10-26",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-10-27",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember",
-        "us-gaap:StatementBusinessSegmentsAxis": "amat:SemiconductorSystemsSegmentMember"
-       }
-      }
-     ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026_htm.xml"
     }
    ],
    "errors": []
@@ -4095,16 +4104,16 @@
     {
      "kind": "quarterly",
      "form": "10-Q",
-     "accession": "0001045810-26-000075",
-     "filed": "2026-08-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+     "accession": "0001045810-26-000101",
+     "filed": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
      "facts": [
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.22,
+       "value": 0.18,
        "unit": "number",
        "start": "2026-01-26",
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerAMember",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
@@ -4113,48 +4122,12 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.14,
+       "value": 0.17,
        "unit": "number",
        "start": "2026-01-26",
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerBMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.13,
-       "unit": "number",
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "dims": {
-        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerCMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.11,
-       "unit": "number",
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "dims": {
-        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerDMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.1,
-       "unit": "number",
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "dims": {
-        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerEMember",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
         "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
        }
@@ -4166,7 +4139,7 @@
        "start": "2025-01-27",
        "end": "2026-01-25",
        "dims": {
-        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerFMember",
+        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerCMember",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
         "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
        }
@@ -4178,7 +4151,7 @@
        "start": "2025-01-27",
        "end": "2026-01-25",
        "dims": {
-        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerGMember",
+        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerDMember",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
         "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
        }
@@ -4190,17 +4163,17 @@
        "start": "2025-01-27",
        "end": "2026-01-25",
        "dims": {
-        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerHMember",
+        "srt:MajorCustomersAxis": "nvda:AccountsReceivableCustomerEMember",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
         "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
        }
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 4616000000.0,
+       "value": 2738000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {}
       },
       {
@@ -4213,10 +4186,10 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 1796000000.0,
+       "value": 2174000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {}
       },
       {
@@ -4245,96 +4218,256 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 6412000000.0,
+       "value": 4912000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 2035000000.0,
+       "value": 2413000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-07-27",
+       "end": "2025-10-26",
        "dims": {}
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 3200000000.0,
+       "value": 3900000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {}
       },
       {
        "concept": "nvda:RevenueRemainingPerformanceObligationContractWithCustomerLiabilityAmount",
-       "value": 3000000000.0,
+       "value": 3600000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {}
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.39,
+       "value": 0.4,
        "unit": "number",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-07-27"
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-10-26"
        }
       },
       {
-       "concept": "us-gaap:GuaranteeObligationsMaximumExposure",
-       "value": 108500000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2026-07-26",
-       "dims": {}
-      },
-      {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.38,
+       "value": 0.76,
        "unit": "number",
-       "start": "2026-04-27",
-       "end": "2026-07-26",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
        "dims": {
-        "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:US",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
         "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
        }
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.3,
+       "value": 0.85,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:US",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.79,
        "unit": "number",
        "start": "2026-01-26",
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {
-        "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:US",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
         "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
        }
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.3,
-       "unit": "number",
-       "start": "2025-04-28",
-       "end": "2025-07-27",
-       "dims": {
-        "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.35,
+       "value": 0.83,
        "unit": "number",
        "start": "2025-01-27",
-       "end": "2025-07-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:US",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.91,
+       "unit": "number",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:TW",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.92,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:TW",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.82,
+       "unit": "number",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:TW",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.89,
+       "unit": "number",
+       "start": "2025-01-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "country:TW",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.77,
+       "unit": "number",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "nvda:ChinaIncludingHongKongMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.67,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "nvda:ChinaIncludingHongKongMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.75,
+       "unit": "number",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "nvda:ChinaIncludingHongKongMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.72,
+       "unit": "number",
+       "start": "2025-01-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:TopFiveDirectCustomersInGeographicAreaMember",
+        "srt:StatementGeographicalAxis": "nvda:ChinaIncludingHongKongMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.01,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:StatementGeographicalAxis": "nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.01,
+       "unit": "number",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:StatementGeographicalAxis": "nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.01,
+       "unit": "number",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:StatementGeographicalAxis": "nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.01,
+       "unit": "number",
+       "start": "2025-01-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:StatementGeographicalAxis": "nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.37,
+       "unit": "number",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
        "dims": {
         "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4343,10 +4476,46 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.16,
+       "value": 0.33,
        "unit": "number",
-       "start": "2026-04-27",
-       "end": "2026-07-26",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "dims": {
+        "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.31,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.34,
+       "unit": "number",
+       "start": "2025-01-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:StatementGeographicalAxis": "us-gaap:NonUsMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.14,
+       "unit": "number",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer1Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4356,10 +4525,10 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.16,
+       "value": 0.11,
        "unit": "number",
-       "start": "2026-01-26",
-       "end": "2026-07-26",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer2Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4369,10 +4538,10 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.15,
+       "value": 0.11,
        "unit": "number",
-       "start": "2026-01-26",
-       "end": "2026-07-26",
+       "start": "2026-07-27",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer3Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4385,7 +4554,7 @@
        "value": 0.13,
        "unit": "number",
        "start": "2026-01-26",
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer4Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4395,10 +4564,10 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.23,
+       "value": 0.12,
        "unit": "number",
-       "start": "2025-04-28",
-       "end": "2025-07-27",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer5Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4408,10 +4577,10 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.16,
+       "value": 0.12,
        "unit": "number",
-       "start": "2025-04-28",
-       "end": "2025-07-27",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer6Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4421,10 +4590,10 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.2,
+       "value": 0.11,
        "unit": "number",
-       "start": "2025-01-27",
-       "end": "2025-07-27",
+       "start": "2026-01-26",
+       "end": "2026-10-25",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer7Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4434,10 +4603,10 @@
       },
       {
        "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.15,
+       "value": 0.22,
        "unit": "number",
-       "start": "2025-01-27",
-       "end": "2025-07-27",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
        "dims": {
         "srt:MajorCustomersAxis": "nvda:RevenueCustomer8Member",
         "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
@@ -4446,15 +4615,80 @@
        }
       },
       {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.15,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:RevenueCustomer9Member",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.13,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:RevenueCustomer10Member",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.11,
+       "unit": "number",
+       "start": "2025-07-28",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:RevenueCustomer11Member",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.21,
+       "unit": "number",
+       "start": "2025-01-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:RevenueCustomer12Member",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.13,
+       "unit": "number",
+       "start": "2025-01-27",
+       "end": "2025-10-26",
+       "dims": {
+        "srt:MajorCustomersAxis": "nvda:RevenueCustomer13Member",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember",
+        "us-gaap:StatementBusinessSegmentsAxis": "nvda:ComputeAndNetworkingMember"
+       }
+      },
+      {
        "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
-       "value": 7207000000.0,
+       "value": 8433000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-26",
+       "end": "2026-10-25",
        "dims": {}
       }
      ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726_htm.xml"
+     "instance": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025_htm.xml"
     },
     {
      "kind": "annual",
@@ -12872,16 +13106,16 @@
     {
      "kind": "quarterly",
      "form": "10-Q",
-     "accession": "0001571996-26-000046",
-     "filed": "2026-09-08",
-     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
+     "accession": "0001571996-26-000054",
+     "filed": "2026-12-08",
+     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
      "facts": [
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 14761000000.0,
+       "value": 16602000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
@@ -12894,10 +13128,10 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 14957000000.0,
+       "value": 16249000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
@@ -12910,47 +13144,55 @@
       },
       {
        "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
-       "value": 904000000.0,
+       "value": 925000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalRemainderOfFiscalYear",
-       "value": 5351000000.0,
+       "value": 2083000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
-       "value": 4489000000.0,
+       "value": 4933000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
-       "value": 3651000000.0,
+       "value": 3943000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
-       "value": 3942000000.0,
+       "value": 5359000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
-       "value": 1773000000.0,
+       "value": 1841000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-30",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 29718000000.0,
        "unit": "usd",
        "start": null,
        "end": "2026-07-31",
@@ -12958,18 +13200,10 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 27452000000.0,
+       "value": 26181000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-05-01",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 26320000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-05-02",
+       "end": "2025-08-01",
        "dims": {}
       },
       {
@@ -12990,138 +13224,138 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 29718000000.0,
+       "value": 32851000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 26181000000.0,
+       "value": 25108000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-08-01",
+       "end": "2025-10-31",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 29718000000.0,
+       "value": 32851000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 26181000000.0,
+       "value": 25108000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-08-01",
+       "end": "2025-10-31",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 14761000000.0,
+       "value": 16602000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 13759000000.0,
+       "value": 12649000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-08-01",
+       "end": "2025-10-31",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 14761000000.0,
+       "value": 16602000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 13759000000.0,
+       "value": 12649000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-08-01",
+       "end": "2025-10-31",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 14957000000.0,
+       "value": 16249000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 12422000000.0,
+       "value": 12459000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-08-01",
+       "end": "2025-10-31",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 14957000000.0,
+       "value": 16249000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 12422000000.0,
+       "value": 12459000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2025-08-01",
+       "end": "2025-10-31",
        "dims": {}
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 132000000000.0,
+       "value": 174000000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.77,
+       "value": 0.83,
        "unit": "number",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-08-01"
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-10-31"
        }
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.14,
+       "value": 0.1,
        "unit": "number",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2027-08-01"
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2027-10-31"
        }
       },
       {
        "concept": "us-gaap:GuaranteeObligationsMaximumExposure",
-       "value": 8600000000.0,
+       "value": 13700000000.0,
        "unit": "usd",
        "start": null,
-       "end": "2026-07-31",
+       "end": "2026-10-30",
        "dims": {}
       }
      ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731_htm.xml"
+     "instance": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030_htm.xml"
     },
     {
      "kind": "annual",

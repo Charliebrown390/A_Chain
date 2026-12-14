@@ -1,6 +1,6 @@
 {
- "built": "2026-12-13T21:14:31+00:00",
- "sec_pulled": "2026-12-07T01:58:26+00:00",
+ "built": "2026-12-14T09:04:46+00:00",
+ "sec_pulled": "2026-12-14T09:03:59+00:00",
  "companies": {
   "ASML": {
    "cik": 937966,
@@ -46,16 +46,16 @@
     {
      "form": "10-K",
      "kind": "annual",
-     "filed": "2025-12-12",
-     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828025056742/amat-20251026.htm",
+     "filed": "2026-12-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
      "rows": [
       {
        "customer": "Customer One",
        "member": "amat:CustomerOneMember",
        "basis": "revenue",
-       "pct": 19.0,
-       "start": "2024-10-28",
-       "end": "2025-10-26",
+       "pct": 20.0,
+       "start": "2025-10-27",
+       "end": "2026-10-25",
        "months": 12
       },
       {
@@ -63,8 +63,17 @@
        "member": "amat:CustomerTwoMember",
        "basis": "revenue",
        "pct": 15.0,
-       "start": "2024-10-28",
-       "end": "2025-10-26",
+       "start": "2025-10-27",
+       "end": "2026-10-25",
+       "months": 12
+      },
+      {
+       "customer": "Customer Three",
+       "member": "amat:CustomerThreeMember",
+       "basis": "revenue",
+       "pct": 11.0,
+       "start": "2025-10-27",
+       "end": "2026-10-25",
        "months": 12
       }
      ]
@@ -96,13 +105,18 @@
      ]
     }
    ],
-   "rpo": null,
+   "rpo": {
+    "usd_bn": 1.2,
+    "end": "2026-10-25",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm"
+   },
    "credit": {
     "customer_prepayments": {
-     "usd_bn": 3.27,
-     "end": "2026-07-26",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026058235/amat-20260726.htm",
+     "usd_bn": 3.58,
+     "end": "2026-10-25",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026078645/amat-20261025.htm",
      "concept": "ContractWithCustomerLiability"
     }
    }
@@ -489,89 +503,71 @@
     {
      "form": "10-Q",
      "kind": "quarterly",
-     "filed": "2026-08-26",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+     "filed": "2026-12-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
      "rows": [
-      {
-       "customer": "Revenue Customer2",
-       "member": "nvda:RevenueCustomer2Member",
-       "basis": "revenue",
-       "pct": 16.0,
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
-      },
-      {
-       "customer": "Revenue Customer3",
-       "member": "nvda:RevenueCustomer3Member",
-       "basis": "revenue",
-       "pct": 15.0,
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
-      },
       {
        "customer": "Revenue Customer4",
        "member": "nvda:RevenueCustomer4Member",
        "basis": "revenue",
        "pct": 13.0,
        "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
+       "end": "2026-10-25",
+       "months": 9
+      },
+      {
+       "customer": "Revenue Customer5",
+       "member": "nvda:RevenueCustomer5Member",
+       "basis": "revenue",
+       "pct": 12.0,
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "months": 9
+      },
+      {
+       "customer": "Revenue Customer6",
+       "member": "nvda:RevenueCustomer6Member",
+       "basis": "revenue",
+       "pct": 12.0,
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "months": 9
+      },
+      {
+       "customer": "Revenue Customer7",
+       "member": "nvda:RevenueCustomer7Member",
+       "basis": "revenue",
+       "pct": 11.0,
+       "start": "2026-01-26",
+       "end": "2026-10-25",
+       "months": 9
       },
       {
        "customer": "Accounts Receivable Customer A",
        "member": "nvda:AccountsReceivableCustomerAMember",
        "basis": "receivables",
-       "pct": 22.0,
+       "pct": 18.0,
        "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
+       "end": "2026-10-25",
+       "months": 9
       },
       {
        "customer": "Accounts Receivable Customer B",
        "member": "nvda:AccountsReceivableCustomerBMember",
        "basis": "receivables",
-       "pct": 14.0,
+       "pct": 17.0,
        "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
-      },
-      {
-       "customer": "Accounts Receivable Customer C",
-       "member": "nvda:AccountsReceivableCustomerCMember",
-       "basis": "receivables",
-       "pct": 13.0,
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
-      },
-      {
-       "customer": "Accounts Receivable Customer D",
-       "member": "nvda:AccountsReceivableCustomerDMember",
-       "basis": "receivables",
-       "pct": 11.0,
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
-      },
-      {
-       "customer": "Accounts Receivable Customer E",
-       "member": "nvda:AccountsReceivableCustomerEMember",
-       "basis": "receivables",
-       "pct": 10.0,
-       "start": "2026-01-26",
-       "end": "2026-07-26",
-       "months": 6
+       "end": "2026-10-25",
+       "months": 9
       }
      ]
     }
    ],
    "rpo": {
-    "usd_bn": 3.2,
-    "end": "2026-07-26",
+    "usd_bn": 3.9,
+    "end": "2026-10-25",
     "form": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"
    },
    "credit": {
     "purchase_obligations": {
@@ -582,17 +578,17 @@
      "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
     },
     "customer_prepayments": {
-     "usd_bn": 6.41,
-     "end": "2026-07-26",
+     "usd_bn": 4.91,
+     "end": "2026-10-25",
      "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
      "concept": "ContractWithCustomerLiability"
     },
     "op_lease_payments": {
-     "usd_bn": 7.21,
-     "end": "2026-07-26",
+     "usd_bn": 8.43,
+     "end": "2026-10-25",
      "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue"
     }
    }
@@ -2212,51 +2208,51 @@
     }
    ],
    "rpo": {
-    "usd_bn": 132.0,
-    "end": "2026-07-31",
+    "usd_bn": 174.0,
+    "end": "2026-10-30",
     "form": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm"
    },
    "credit": {
     "maturities": {
-     "end": "2026-07-31",
+     "end": "2026-10-30",
      "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
      "ladder": [
       [
        "Rest of FY2027",
-       5.35
+       2.08
       ],
       [
        "FY2028",
-       4.49
+       4.93
       ],
       [
        "FY2029",
-       3.65
-      ],
-      [
-       "FY2030",
        3.94
       ],
       [
+       "FY2030",
+       5.36
+      ],
+      [
        "FY2031",
-       1.77
+       1.84
       ]
      ]
     },
     "customer_prepayments": {
-     "usd_bn": 29.72,
-     "end": "2026-07-31",
+     "usd_bn": 32.85,
+     "end": "2026-10-30",
      "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
      "concept": "ContractWithCustomerLiability"
     },
     "op_lease_payments": {
-     "usd_bn": 0.9,
-     "end": "2026-07-31",
+     "usd_bn": 0.93,
+     "end": "2026-10-30",
      "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000046/dell-20260731.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000054/dell-20261030.htm",
      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue"
     }
    }
