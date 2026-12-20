@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T09:03:59+00:00",
+ "generated": "2026-12-20T23:45:10+00:00",
  "companies": {
   "ASML": {
    "cik": 937966,
@@ -3113,6 +3113,375 @@
    "cik": 883241,
    "filings": [
     {
+     "kind": "annual",
+     "form": "10-K",
+     "accession": "0000883241-26-000027",
+     "filed": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
+     "facts": [
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 2844703000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 2245961000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 588592000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 382557000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 541930000.0,
+       "unit": "usd",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 353773000.0,
+       "unit": "usd",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 814000.0,
+       "unit": "usd",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.495,
+       "unit": "number",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:ElectronicDesignAutomationMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.62,
+       "unit": "number",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:ElectronicDesignAutomationMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.664,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:ElectronicDesignAutomationMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.19,
+       "unit": "number",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:DesignIPProductGroupMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.248,
+       "unit": "number",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:DesignIPProductGroupMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.311,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:DesignIPProductGroupMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.31,
+       "unit": "number",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:AnsysProductGroupMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.107,
+       "unit": "number",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:AnsysProductGroupMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.0,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "snps:AnsysProductGroupMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.005,
+       "unit": "number",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "us-gaap:ProductAndServiceOtherMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.025,
+       "unit": "number",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "us-gaap:ProductAndServiceOtherMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.025,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:ProductOrServiceAxis": "us-gaap:ProductAndServiceOtherMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 3433295000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 2628518000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+       "value": 14000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "snps:RevenueRemainingPerformanceObligationNonCancellableAmount",
+       "value": 4100000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.42,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+       "value": 11400000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "snps:RevenueRemainingPerformanceObligationNonCancellableAmount",
+       "value": 2000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+       "value": 1024876000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
+       "value": 1024878000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
+       "value": 24878000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
+       "value": 2024878000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive",
+       "value": 0.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive",
+       "value": 6000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
+       "value": 886093000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.126,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:MajorCustomersAxis": "snps:OneCustomerMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      }
+     ],
+     "instance": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031_htm.xml"
+    },
+    {
      "kind": "quarterly",
      "form": "10-Q",
      "accession": "0000883241-26-000025",
@@ -3479,387 +3848,6 @@
       }
      ],
      "instance": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731_htm.xml"
-    },
-    {
-     "kind": "annual",
-     "form": "10-K",
-     "accession": "0000883241-25-000028",
-     "filed": "2025-12-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
-     "facts": [
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 2245961000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 1391737000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 382557000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 340831000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 353773000.0,
-       "unit": "usd",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 814000.0,
-       "unit": "usd",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 996000.0,
-       "unit": "usd",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.62,
-       "unit": "number",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:ElectronicDesignAutomationMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.664,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:ElectronicDesignAutomationMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.692,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:ElectronicDesignAutomationMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.248,
-       "unit": "number",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:DesignIPProductGroupMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.311,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:DesignIPProductGroupMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.29,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:DesignIPProductGroupMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.107,
-       "unit": "number",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:AnsysProductGroupMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.0,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:AnsysProductGroupMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.0,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "snps:AnsysProductGroupMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.025,
-       "unit": "number",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "us-gaap:ProductAndServiceOtherMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.025,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "us-gaap:ProductAndServiceOtherMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.018,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "srt:ProductOrServiceAxis": "us-gaap:ProductAndServiceOtherMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:ProductConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 2628518000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 1732568000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 11400000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "snps:RevenueRemainingPerformanceObligationNonCancellableAmount",
-       "value": 2000000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.45,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2025-11-01"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 8100000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "snps:RevenueRemainingPerformanceObligationNonCancellableAmount",
-       "value": 1200000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
-       "value": 24734000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
-       "value": 1624734000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
-       "value": 3874734000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
-       "value": 24734000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive",
-       "value": 2024735000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive",
-       "value": 6000000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
-       "value": 909864000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.126,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:MajorCustomersAxis": "snps:OneCustomerMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.135,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "srt:MajorCustomersAxis": "snps:OneCustomerMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      }
-     ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031_htm.xml"
     }
    ],
    "errors": []
@@ -5951,6 +5939,354 @@
    "cik": 1730168,
    "filings": [
     {
+     "kind": "annual",
+     "form": "10-K",
+     "accession": "0001730168-26-000094",
+     "filed": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "facts": [
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 2656000000.0,
+       "unit": "usd",
+       "start": "2025-11-03",
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 2672000000.0,
+       "unit": "usd",
+       "start": "2024-11-04",
+       "end": "2025-11-02",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 3250000000.0,
+       "unit": "usd",
+       "start": "2023-10-30",
+       "end": "2024-11-03",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 12093000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 13016000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-11-02",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+       "value": 186000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.35,
+       "unit": "number",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 9749000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 9469000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-11-02",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 2344000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 3547000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-11-02",
+       "dims": {}
+      },
+      {
+       "concept": "avgo:LesseeOpeartingLeaseNotYetCommencedAmount",
+       "value": 394000000.0,
+       "unit": "usd",
+       "start": "2025-11-03",
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
+       "value": 1503000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+       "value": 0.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
+       "value": 5127000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
+       "value": 2405000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
+       "value": 6406000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive",
+       "value": 6856000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive",
+       "value": 38033000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2025-11-03",
+       "end": "2026-11-01",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-11-03",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
+       "value": 1.0,
+       "unit": "number",
+       "start": "2024-11-04",
+       "end": "2025-11-02",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.49,
+       "unit": "number",
+       "start": "2025-11-03",
+       "end": "2026-11-01",
+       "dims": {
+        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.32,
+       "unit": "number",
+       "start": "2024-11-04",
+       "end": "2025-11-02",
+       "dims": {
+        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.28,
+       "unit": "number",
+       "start": "2023-10-30",
+       "end": "2024-11-03",
+       "dims": {
+        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
+       "value": 1.0,
+       "unit": "customer",
+       "start": "2025-11-03",
+       "end": "2026-11-01",
+       "dims": {
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.68,
+       "unit": "number",
+       "start": "2025-11-03",
+       "end": "2026-11-01",
+       "dims": {
+        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.44,
+       "unit": "number",
+       "start": "2024-11-04",
+       "end": "2025-11-02",
+       "dims": {
+        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFirstAnniversary",
+       "value": 27318000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnSecondAnniversary",
+       "value": 96499000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnThirdAnniversary",
+       "value": 5789000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFourthAnniversary",
+       "value": 276000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFifthAnniversary",
+       "value": 272000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationDueAfterFiveYears",
+       "value": 317000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
+       "value": 130471000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "avgo:UsGaap_GuaranteeObligationsMaximumExposureToSPV",
+       "value": 43000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "avgo:GuaranteeObligationsMaximumExposureInterestRateSwap",
+       "value": 5500000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      },
+      {
+       "concept": "avgo:UsGaap_GuaranteeObligationsMaximumExposureToExistingLeasingEntity",
+       "value": 29000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-11-01",
+       "dims": {}
+      }
+     ],
+     "instance": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101_htm.xml"
+    },
+    {
      "kind": "quarterly",
      "form": "10-Q",
      "accession": "0001730168-26-000080",
@@ -6161,322 +6497,6 @@
       }
      ],
      "instance": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802_htm.xml"
-    },
-    {
-     "kind": "annual",
-     "form": "10-K",
-     "accession": "0001730168-25-000121",
-     "filed": "2025-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
-     "facts": [
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 2672000000.0,
-       "unit": "usd",
-       "start": "2024-11-04",
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 3250000000.0,
-       "unit": "usd",
-       "start": "2023-10-30",
-       "end": "2024-11-03",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 1503000000.0,
-       "unit": "usd",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 13016000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 14495000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-11-03",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 33300000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.35,
-       "unit": "number",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2025-11-02"
-       }
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 9469000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 9395000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-11-03",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 3547000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 5100000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-11-03",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
-       "value": 1725000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
-       "value": 3152000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
-       "value": 2500000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
-       "value": 7120000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
-       "value": 4655000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive",
-       "value": 6406000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive",
-       "value": 43287000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2024-11-04",
-       "end": "2025-11-02",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
-       "value": 1.0,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-11-03",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.32,
-       "unit": "number",
-       "start": "2024-11-04",
-       "end": "2025-11-02",
-       "dims": {
-        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.28,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-11-03",
-       "dims": {
-        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.21,
-       "unit": "number",
-       "start": "2022-10-31",
-       "end": "2023-10-29",
-       "dims": {
-        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "avgo:ConcentrationRiskNumberofMajorCustomers",
-       "value": 1.0,
-       "unit": "customer",
-       "start": "2024-11-04",
-       "end": "2025-11-02",
-       "dims": {
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.44,
-       "unit": "number",
-       "start": "2024-11-04",
-       "end": "2025-11-02",
-       "dims": {
-        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.18,
-       "unit": "number",
-       "start": "2023-10-30",
-       "end": "2024-11-03",
-       "dims": {
-        "srt:MajorCustomersAxis": "avgo:MajorCustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:AccountsReceivableMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFirstAnniversary",
-       "value": 106000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnSecondAnniversary",
-       "value": 12000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnThirdAnniversary",
-       "value": 10000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFourthAnniversary",
-       "value": 4000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFifthAnniversary",
-       "value": 0.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationDueAfterFiveYears",
-       "value": 0.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
-       "value": 132000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-11-02",
-       "dims": {}
-      }
-     ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102_htm.xml"
     }
    ],
    "errors": []
@@ -8176,6 +8196,78 @@
    "cik": 723125,
    "filings": [
     {
+     "kind": "quarterly",
+     "form": "10-Q",
+     "accession": "0000723125-26-000044",
+     "filed": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
+     "facts": [
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.25,
+       "unit": "number",
+       "start": null,
+       "end": "2026-12-03",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-12-04"
+       }
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 26551000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-12-03",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 12895000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-09-03",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 26690000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-12-03",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 12910000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-09-03",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+       "value": 172000000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-12-03",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.17,
+       "unit": "number",
+       "start": "2025-08-29",
+       "end": "2025-11-27",
+       "dims": {
+        "srt:MajorCustomersAxis": "mu:UndisclosedCustomerMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:RevenueFromContractWithCustomerMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      }
+     ],
+     "instance": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203_htm.xml"
+    },
+    {
      "kind": "annual",
      "form": "10-K",
      "accession": "0000723125-26-000023",
@@ -8378,66 +8470,6 @@
       }
      ],
      "instance": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903_htm.xml"
-    },
-    {
-     "kind": "quarterly",
-     "form": "10-Q",
-     "accession": "0000723125-26-000015",
-     "filed": "2026-06-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
-     "facts": [
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.333,
-       "unit": "number",
-       "start": null,
-       "end": "2026-05-28",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-05-29"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 5000000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2026-05-28",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 422000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2026-05-28",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.1,
-       "unit": "number",
-       "start": "2025-08-29",
-       "end": "2026-05-28",
-       "dims": {
-        "srt:MajorCustomersAxis": "mu:UndisclosedCustomerMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:RevenueFromContractWithCustomerMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.16,
-       "unit": "number",
-       "start": "2024-08-30",
-       "end": "2025-05-29",
-       "dims": {
-        "srt:MajorCustomersAxis": "mu:UndisclosedCustomerMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:RevenueFromContractWithCustomerMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      }
-     ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528_htm.xml"
     }
    ],
    "errors": []
@@ -14434,6 +14466,282 @@
    "cik": 1645590,
    "filings": [
     {
+     "kind": "annual",
+     "form": "10-K",
+     "accession": "0001645590-26-000100",
+     "filed": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
+     "facts": [
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 5736000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
+       "value": 5358000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 1043000000.0,
+       "unit": "usd",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 1018000000.0,
+       "unit": "usd",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:InterestPaidNet",
+       "value": 772000000.0,
+       "unit": "usd",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.1,
+       "unit": "number",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
+       "dims": {
+        "srt:MajorCustomersAxis": "hpe:CustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.1,
+       "unit": "number",
+       "start": "2024-11-01",
+       "end": "2025-10-31",
+       "dims": {
+        "srt:MajorCustomersAxis": "hpe:CustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.14,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:MajorCustomersAxis": "hpe:CustomerOneMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ConcentrationRiskPercentage1",
+       "value": 0.11,
+       "unit": "number",
+       "start": "2023-11-01",
+       "end": "2024-10-31",
+       "dims": {
+        "srt:MajorCustomersAxis": "hpe:CustomerTwoMember",
+        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
+        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
+       }
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 5660000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 4980000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 5660000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
+       "value": 4980000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 11396000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:ContractWithCustomerLiability",
+       "value": 10338000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2025-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
+       "value": 11400000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.49,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.22,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2027-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.14,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2028-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.08,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2029-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
+       "value": 0.05,
+       "unit": "number",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2030-11-01"
+       }
+      },
+      {
+       "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
+       "value": 2320000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:FinanceLeaseLiabilityPaymentsDue",
+       "value": 26000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
+       "value": 2943000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
+       "value": 2984000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
+       "value": 2954000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
+       "value": 854000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive",
+       "value": 1650000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive",
+       "value": 6751000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      },
+      {
+       "concept": "us-gaap:GuaranteeObligationsMaximumExposure",
+       "value": 368000000.0,
+       "unit": "usd",
+       "start": null,
+       "end": "2026-10-31",
+       "dims": {}
+      }
+     ],
+     "instance": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031_htm.xml"
+    },
+    {
      "kind": "quarterly",
      "form": "10-Q",
      "accession": "0001645590-26-000080",
@@ -14580,292 +14888,6 @@
       }
      ],
      "instance": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731_htm.xml"
-    },
-    {
-     "kind": "annual",
-     "form": "10-K",
-     "accession": "0001645590-25-000130",
-     "filed": "2025-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
-     "facts": [
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 5358000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 3904000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 1018000000.0,
-       "unit": "usd",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 772000000.0,
-       "unit": "usd",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:InterestPaidNet",
-       "value": 677000000.0,
-       "unit": "usd",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.1,
-       "unit": "number",
-       "start": "2024-11-01",
-       "end": "2025-10-31",
-       "dims": {
-        "srt:MajorCustomersAxis": "hpe:CustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.14,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:MajorCustomersAxis": "hpe:CustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.11,
-       "unit": "number",
-       "start": "2023-11-01",
-       "end": "2024-10-31",
-       "dims": {
-        "srt:MajorCustomersAxis": "hpe:CustomerTwoMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ConcentrationRiskPercentage1",
-       "value": 0.11,
-       "unit": "number",
-       "start": "2022-11-01",
-       "end": "2023-10-31",
-       "dims": {
-        "srt:MajorCustomersAxis": "hpe:CustomerOneMember",
-        "us-gaap:ConcentrationRiskByBenchmarkAxis": "us-gaap:SalesRevenueNetMember",
-        "us-gaap:ConcentrationRiskByTypeAxis": "us-gaap:CustomerConcentrationRiskMember"
-       }
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 4980000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 3578000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 4980000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 3578000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 10338000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 7482000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2024-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 10300000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 2500000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:BusinessAcquisitionAxis": "hpe:JuniperNetworksIncMember"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.5,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2025-11-01"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.23,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-11-01"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.14,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2027-11-01"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.07,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2028-11-01"
-       }
-      },
-      {
-       "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.04,
-       "unit": "number",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2029-11-01"
-       }
-      },
-      {
-       "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
-       "value": 1990000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:FinanceLeaseLiabilityPaymentsDue",
-       "value": 34000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInNextTwelveMonths",
-       "value": 3804000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearTwo",
-       "value": 3136000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearThree",
-       "value": 3778000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFour",
-       "value": 2376000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalInYearFive",
-       "value": 404000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:LongTermDebtMaturitiesRepaymentsOfPrincipalAfterYearFive",
-       "value": 8250000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      },
-      {
-       "concept": "us-gaap:GuaranteeObligationsMaximumExposure",
-       "value": 336000000.0,
-       "unit": "usd",
-       "start": null,
-       "end": "2025-10-31",
-       "dims": {}
-      }
-     ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031_htm.xml"
     }
    ],
    "errors": []
@@ -18856,16 +18878,16 @@
     {
      "kind": "quarterly",
      "form": "10-Q",
-     "accession": "0001193125-26-389274",
-     "filed": "2026-09-11",
-     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+     "accession": "0001193125-26-497485",
+     "filed": "2026-12-15",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
      "facts": [
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 14686000000.0,
+       "value": 10489000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
@@ -18878,48 +18900,48 @@
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligation",
-       "value": 664000000000.0,
+       "value": 638000000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.13,
+       "value": 0.15,
        "unit": "U_pure",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-09-01"
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2026-12-01"
        }
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.37,
+       "value": 0.39,
        "unit": "U_pure",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2027-09-01"
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2027-12-01"
        }
       },
       {
        "concept": "us-gaap:RevenueRemainingPerformanceObligationPercentage",
-       "value": 0.34,
+       "value": 0.33,
        "unit": "U_pure",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {
-        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2029-09-01"
+        "us-gaap:RevenueRemainingPerformanceObligationExpectedTimingOfSatisfactionStartDateAxis": "2029-12-01"
        }
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityCurrent",
-       "value": 14686000000.0,
+       "value": 10489000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
@@ -18932,10 +18954,10 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiabilityNoncurrent",
-       "value": 16103000000.0,
+       "value": 3827000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
@@ -18948,10 +18970,10 @@
       },
       {
        "concept": "us-gaap:ContractWithCustomerLiability",
-       "value": 30789000000.0,
+       "value": 14316000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
@@ -18964,94 +18986,94 @@
       },
       {
        "concept": "us-gaap:LesseeOperatingLeaseLiabilityPaymentsDue",
-       "value": 48050000000.0,
+       "value": 60736000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:FinanceLeaseLiabilityPaymentsDue",
-       "value": 15195000000.0,
+       "value": 15919000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "orcl:LesseeOperatingLeaseLeaseNotYetCommencedLeaseCommitments",
-       "value": 288000000000.0,
+       "value": 263000000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationDueInRemainderOfFiscalYear",
-       "value": 5449000000.0,
+       "value": 9412000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFirstAnniversary",
-       "value": 6176000000.0,
+       "value": 17356000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnSecondAnniversary",
-       "value": 3863000000.0,
+       "value": 12785000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnThirdAnniversary",
-       "value": 4318000000.0,
+       "value": 7114000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFourthAnniversary",
-       "value": 6768000000.0,
+       "value": 6661000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceOnFifthAnniversary",
-       "value": 954000000.0,
+       "value": 2242000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationDueAfterFiveYears",
-       "value": 6622000000.0,
+       "value": 6626000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       },
       {
        "concept": "us-gaap:UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount",
-       "value": 34150000000.0,
+       "value": 62196000000.0,
        "unit": "U_USD",
        "start": null,
-       "end": "2026-08-31",
+       "end": "2026-11-30",
        "dims": {}
       }
      ],
-     "instance": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831_htm.xml"
+     "instance": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130_htm.xml"
     },
     {
      "kind": "annual",

@@ -1,6 +1,6 @@
 {
- "built": "2026-12-20T21:23:27+00:00",
- "sec_pulled": "2026-12-14T09:03:59+00:00",
+ "built": "2026-12-20T23:45:56+00:00",
+ "sec_pulled": "2026-12-20T23:45:10+00:00",
  "companies": {
   "ASML": {
    "cik": 937966,
@@ -346,8 +346,8 @@
     {
      "form": "10-K",
      "kind": "annual",
-     "filed": "2025-12-22",
-     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+     "filed": "2026-12-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
      "rows": [
       {
        "customer": "One Customer",
@@ -362,21 +362,17 @@
     }
    ],
    "rpo": {
-    "usd_bn": 10.9,
-    "end": "2026-07-31",
-    "form": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm"
+    "usd_bn": 14.0,
+    "end": "2026-10-31",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm"
    },
    "credit": {
     "maturities": {
-     "end": "2026-07-31",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+     "end": "2026-10-31",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
      "ladder": [
-      [
-       "Rest of FY2026",
-       0.01
-      ],
       [
        "FY2027",
        1.02
@@ -392,21 +388,29 @@
       [
        "FY2030",
        2.02
+      ],
+      [
+       "FY2031",
+       0.0
+      ],
+      [
+       "FY2032+",
+       6.0
       ]
      ]
     },
     "customer_prepayments": {
-     "usd_bn": 2.72,
-     "end": "2026-07-31",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+     "usd_bn": 3.43,
+     "end": "2026-10-31",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
      "concept": "ContractWithCustomerLiability"
     },
     "op_lease_payments": {
-     "usd_bn": 0.9,
-     "end": "2026-07-31",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+     "usd_bn": 0.89,
+     "end": "2026-10-31",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000027/snps-20261031.htm",
      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue"
     }
    }
@@ -920,46 +924,42 @@
     {
      "form": "10-K",
      "kind": "annual",
-     "filed": "2025-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "filed": "2026-12-16",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
      "rows": [
       {
        "customer": "Major Customer One",
        "member": "avgo:MajorCustomerOneMember",
        "basis": "revenue",
-       "pct": 32.0,
-       "start": "2024-11-04",
-       "end": "2025-11-02",
+       "pct": 49.0,
+       "start": "2025-11-03",
+       "end": "2026-11-01",
        "months": 12
       },
       {
        "customer": "Major Customer One",
        "member": "avgo:MajorCustomerOneMember",
        "basis": "receivables",
-       "pct": 44.0,
-       "start": "2024-11-04",
-       "end": "2025-11-02",
+       "pct": 68.0,
+       "start": "2025-11-03",
+       "end": "2026-11-01",
        "months": 12
       }
      ]
     }
    ],
    "rpo": {
-    "usd_bn": 179.2,
-    "end": "2026-08-02",
-    "form": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm"
+    "usd_bn": 186.0,
+    "end": "2026-11-01",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
    },
    "credit": {
     "maturities": {
-     "end": "2026-08-02",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+     "end": "2026-11-01",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
      "ladder": [
-      [
-       "Rest of FY2026",
-       2.25
-      ],
       [
        "FY2027",
        0.0
@@ -975,28 +975,43 @@
       [
        "FY2030",
        6.41
+      ],
+      [
+       "FY2031",
+       6.86
+      ],
+      [
+       "FY2032+",
+       38.03
       ]
      ]
     },
+    "leases_not_commenced": {
+     "usd_bn": 0.39,
+     "end": "2026-11-01",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+     "concept": "LesseeOpeartingLeaseNotYetCommencedAmount"
+    },
     "purchase_obligations": {
-     "usd_bn": 126.82,
-     "end": "2026-08-02",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+     "usd_bn": 130.47,
+     "end": "2026-11-01",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
      "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
     },
     "customer_prepayments": {
-     "usd_bn": 13.12,
-     "end": "2026-08-02",
-     "form": "10-Q",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+     "usd_bn": 12.09,
+     "end": "2026-11-01",
+     "form": "10-K",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
      "concept": "ContractWithCustomerLiability"
     },
     "op_lease_payments": {
-     "usd_bn": 1.73,
-     "end": "2025-11-02",
+     "usd_bn": 1.5,
+     "end": "2026-11-01",
      "form": "10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue"
     }
    }
@@ -1206,26 +1221,26 @@
     {
      "form": "10-Q",
      "kind": "quarterly",
-     "filed": "2026-06-25",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000015/mu-20260528.htm",
+     "filed": "2026-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
      "rows": [
       {
        "customer": "Undisclosed Customer",
        "member": "mu:UndisclosedCustomerMember",
        "basis": "revenue",
-       "pct": 10.0,
+       "pct": 17.0,
        "start": "2025-08-29",
-       "end": "2026-05-28",
-       "months": 9
+       "end": "2025-11-27",
+       "months": 3
       }
      ]
     }
    ],
    "rpo": {
-    "usd_bn": 134.0,
-    "end": "2026-09-03",
-    "form": "10-K",
-    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm"
+    "usd_bn": 172.0,
+    "end": "2026-12-03",
+    "form": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm"
    },
    "credit": {
     "maturities": {
@@ -1267,10 +1282,10 @@
      "concept": "UnrecordedUnconditionalPurchaseObligationBalanceSheetAmount"
     },
     "customer_prepayments": {
-     "usd_bn": 13.0,
-     "end": "2026-09-03",
-     "form": "10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000023/mu-20260903.htm",
+     "usd_bn": 26.69,
+     "end": "2026-12-03",
+     "form": "10-Q",
+     "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
      "concept": "ContractWithCustomerLiability"
     }
    }
@@ -2394,78 +2409,78 @@
     {
      "form": "10-K",
      "kind": "annual",
-     "filed": "2025-12-18",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "filed": "2026-12-14",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
      "rows": [
       {
        "customer": "Customer One",
        "member": "hpe:CustomerOneMember",
        "basis": "revenue",
        "pct": 10.0,
-       "start": "2024-11-01",
-       "end": "2025-10-31",
+       "start": "2025-11-01",
+       "end": "2026-10-31",
        "months": 12
       }
      ]
     }
    ],
    "rpo": {
-    "usd_bn": 10.9,
-    "end": "2026-07-31",
-    "form": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000080/hpe-20260731.htm"
+    "usd_bn": 11.4,
+    "end": "2026-10-31",
+    "form": "10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm"
    },
    "credit": {
     "maturities": {
-     "end": "2025-10-31",
+     "end": "2026-10-31",
      "form": "10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
      "ladder": [
       [
-       "FY2026",
-       3.8
-      ],
-      [
        "FY2027",
-       3.14
+       2.94
       ],
       [
        "FY2028",
-       3.78
+       2.98
       ],
       [
        "FY2029",
-       2.38
+       2.95
       ],
       [
        "FY2030",
-       0.4
+       0.85
       ],
       [
-       "FY2031+",
-       8.25
+       "FY2031",
+       1.65
+      ],
+      [
+       "FY2032+",
+       6.75
       ]
      ]
     },
     "customer_prepayments": {
-     "usd_bn": 10.34,
-     "end": "2025-10-31",
+     "usd_bn": 11.4,
+     "end": "2026-10-31",
      "form": "10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
      "concept": "ContractWithCustomerLiability"
     },
     "op_lease_payments": {
-     "usd_bn": 1.99,
-     "end": "2025-10-31",
+     "usd_bn": 2.32,
+     "end": "2026-10-31",
      "form": "10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
      "concept": "LesseeOperatingLeaseLiabilityPaymentsDue"
     },
     "fin_lease_payments": {
      "usd_bn": 0.03,
-     "end": "2025-10-31",
+     "end": "2026-10-31",
      "form": "10-K",
-     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559025000130/hpe-20251031.htm",
+     "url": "https://www.sec.gov/Archives/edgar/data/1645590/000164559026000100/hpe-20261031.htm",
      "concept": "FinanceLeaseLiabilityPaymentsDue"
     }
    }
@@ -2936,10 +2951,10 @@
    "cik": 1341439,
    "filings": [],
    "rpo": {
-    "usd_bn": 664.0,
-    "end": "2026-08-31",
+    "usd_bn": 638.0,
+    "end": "2026-11-30",
     "form": "10-Q",
-    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
+    "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm"
    },
    "credit": {}
   },
